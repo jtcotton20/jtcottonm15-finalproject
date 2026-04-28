@@ -1,0 +1,17 @@
+I concentrated on designing a clear and useful user interface while fulfilling all the technological
+ requirements when creating the Task Manager program. To effectively handle task creation,
+  deletion, and modifications, I organized the program using an array of objects to store 
+  task data. Priority, importance, completion status, and a timestamp created with the Date 
+  object are all included in each job.            
+  
+Keeping the code organized while dynamically updating the DOM was one of my biggest challenges. 
+In order to fix this, I built a special renderTasks() function that reconstructs the task list 
+each time something changes. This method decreased issues associated with incomplete updates and 
+guaranteed consistency. Conditional style implementation presented another difficulty. 
+In order to address this, I combined JavaScript style manipulation with CSS classes for priority 
+to highlight crucial activities and indicate finished ones with a strikethrough.        
+
+In order to comply with debugging and grading criteria, I also made sure to report task 
+modifications using JSON.stringify(). Overall, this project reinforced the value of creating 
+clear and manageable code while deepening my grasp of event handling, DOM manipulation, and 
+working with JavaScript objects.
